@@ -22,7 +22,7 @@ If the answer is **YES** to any of the following statements above you should NOT
 
 Please include links to reputable sources to confirm your statements. The acceptable list is:
 
-* [http://www.wowhead.com/](http://www.wowhead.com/)
+* [http://cata.cavernoftime.com/](http://cata.cavernoftime.com/)
 
 We will ignore and potentially close issues with links to other server or unacceptable reference.
 
