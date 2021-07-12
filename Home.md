@@ -1,5 +1,5 @@
 # Blackwing-Lair
-![](https://imgur.com/TULGA3f.png)
+![](https://imgur.com/1I8hukK.png)
 
 Welcome to the WoW-Reign's Wiki!
 
