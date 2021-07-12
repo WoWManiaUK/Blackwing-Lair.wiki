@@ -1,3 +1,5 @@
+![](https://imgur.com/1I8hukK.png)
+
 ## READ FIRST!
 This is a simple guideline on how to report an issue in a way that it makes it easier for us to reproduce and fix.
 
