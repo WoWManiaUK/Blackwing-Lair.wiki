@@ -1,4 +1,4 @@
-![](https://imgur.com/TULGA3f.png)
+![](https://imgur.com/1I8hukK.png)
 ### Welcome to WoW-Reign's BugTracker.
 
 All known issues can be found here. If your issue is not here (search first) then we don't know about it.
